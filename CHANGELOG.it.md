@@ -1,5 +1,14 @@
 # Novità
 
+## [0.11.0] - 2026-12-07
+
+Dipingere dietro i fari supplementari da notte.
+
+### Novità
+- **Vista → Fari supplementari da notte**: i fari montati per le prove notturne, davanti al paraurti o al cofano,
+  all'avvio sono nascosti, così puoi dipingere le parti dietro; accendili dal menu per vederli. La scelta viene
+  ricordata, i fanali dell'auto restano sempre, e l'icona della livrea esportata mostra comunque i fari da notte.
+
 ## [0.10.2] - 2026-11-27
 
 Progetti con tante grafiche: molta meno memoria video, molto più veloci e niente più perso.

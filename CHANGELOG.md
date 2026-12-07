@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.11.0] - 2026-12-07
+
+Paint behind the night light pods.
+
+### New
+- **View → Night light pods**: the extra lights mounted for night stages, in front of the bumper or bonnet, are
+  hidden at start so you can paint the panels behind them; turn them on from the menu to see them. The choice is
+  remembered, the headlights always stay, and the exported livery icon shows the pods anyway.
+
 ## [0.10.2] - 2026-11-27
 
 Projects with many graphics: far less video memory, much faster, and nothing lost any more.
